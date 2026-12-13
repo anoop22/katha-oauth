@@ -1,0 +1,8 @@
+{
+  "client_id": "https://anoop22.github.io/katha-oauth/client.json",
+  "client_name": "Katha Studio",
+  "redirect_uris": ["http://127.0.0.1:49283/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
